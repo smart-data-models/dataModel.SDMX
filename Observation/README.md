@@ -9,7 +9,7 @@ A single observation in the SDMX Cube, may have one or more associated measured 
 This data model has been generated to allow the transformation of SDMX-IM Observation represented in RDF Turtle into JSON-LD format to be consumed by the ETSI NGSI-LD brokers.
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.SDMX/Observation/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.SDMX/Observation/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.SDMX/blob/master/Observation/doc/spec.md)
 
